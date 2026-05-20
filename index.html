@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+    <script src="d3.js"></script>
+    <script src="tumor_small.js"></script>
+    <script src="markers_each.js"></script>
+    <script src="markers_pairs.js"></script>
+    <script src="https://cdn.plot.ly/plotly-3.0.1.min.js" charset="utf-8"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- <div id="div1" style = "position: absolute; left: 0px; top:0px"></div> -->
+    <div id = "left" style="width: 50%; float: left;">
+      <div id="div1"></div>
+
+      <!-- <div id="buttondiv" style="position: absolute; right: 1em;">
+      </div> -->
+
+      <!-- <div id="div3" style="position: absolute; left:0px; top: 550px"></div>
+      <div id="div2" style="position: absolute; left:0px; top: 700px"></div> -->
+      <div id="div3"></div>
+      <div id="div2"></div>
+
+
+      <!-- <div id="div4" style="position: absolute; " -->
+
+
+
+      <div id="uploadSection">
+              <h3>Upload Single-Cell Data</h3>
+              <input type="file" id="fileInput" />
+              <button id="uploadBtn">Upload</button>
+      
+    </div>
+    <pre id="result" style="border: 1px solid #ccc; padding: 10px;"></pre> 
+    </div>
+
+    <div id="right" style="margin-left: 50%">
+      <div id="div4" ></div>
+      <div id="buttondiv" ></div>
+      <div id="div5" ></div>
+    </div>
+
+
+    <script src = "receive.js"></script>
+    <script src="script.js"></script> 
+  </body>
+</html>

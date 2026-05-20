@@ -1,0 +1,88 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+#left{
+    width:50%;
+    height:100%;
+}
+
+#right{
+    width:50%;
+    height:100%;
+}
+
+#div1 {
+    width: 100%;
+    height: 37.5%;
+}
+
+#div2 {
+    width: 100%;
+    height: 37.5%;
+}
+
+#div3{
+    display: flex;
+    align-items: center;
+    width: 80%;
+    height: 12.5%;
+    padding: 0 10px;
+}
+
+#div3 button {
+    flex: 1;
+    height: 75%;
+}
+
+#buttondiv {
+  display: flex;
+  width: 100%;
+  height: 12.5%;
+}
+
+.button-group {
+  display: flex;
+  justify-content: flex-end; 
+  padding: 0 10px;
+  margin-left: auto;     
+  width: 80%;            /* match #div3 container width */
+  align-items: center;
+}
+
+.button-group button {
+  flex: 1;               /* same as #div3 */
+  height: 75%;           /* same as #div3 */
+}
+
+#div4{
+    width: 100%;
+    height: 37.5%; 
+}
+
+#div5 {
+    width: 100%;
+    height: 37.5%;
+}
+
+
+.umap_plot {
+    width: 100%;
+    height: 100%;
+}
+
+.pct_plot {
+    width: 100%;
+    height: 100%;
+}
+
+.heat_plot {
+    width: 100%;
+    height: 100%;
+}
+
+.full-button {
+    width: 100%;
+    height: 100%;
+}
